@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssamblyHelperApp.Console", "AssamblyHelperApp.Console\AssamblyHelperApp.Console.csproj", "{4E8AD512-1C0B-46B0-93FC-C9CCF15E54C3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssamblyHelperApp.ServiceCollectionExtensions", "AssamblyHelperApp.ServiceCollectionExtensions\AssamblyHelperApp.ServiceCollectionExtensions.csproj", "{B97DA735-F72C-4F53-B69E-77249B9ADF01}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssamblyHelperApp.Decorators", "AssamblyHelperApp.Decorators\AssamblyHelperApp.Decorators.csproj", "{36922972-D3B1-4A7F-9243-6491C2B44393}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssamblyHelperApp.Services", "AssamblyHelperApp.Services\AssamblyHelperApp.Services.csproj", "{59D840B6-786F-490F-B3B3-27BBAD1F744E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssamblyHelperApp.Core", "AssamblyHelperApp.Core\AssamblyHelperApp.Core.csproj", "{57380BB2-BDC2-4D76-A272-AEB84A0B4C38}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssamblyHelperApp.ConsoleTest", "AssamblyHelperApp.ConsoleTest\AssamblyHelperApp.ConsoleTest.csproj", "{4970CB74-0114-4CC6-B578-92C3189E58D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E8AD512-1C0B-46B0-93FC-C9CCF15E54C3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E8AD512-1C0B-46B0-93FC-C9CCF15E54C3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E8AD512-1C0B-46B0-93FC-C9CCF15E54C3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E8AD512-1C0B-46B0-93FC-C9CCF15E54C3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B97DA735-F72C-4F53-B69E-77249B9ADF01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B97DA735-F72C-4F53-B69E-77249B9ADF01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B97DA735-F72C-4F53-B69E-77249B9ADF01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B97DA735-F72C-4F53-B69E-77249B9ADF01}.Release|Any CPU.Build.0 = Release|Any CPU
+		{36922972-D3B1-4A7F-9243-6491C2B44393}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36922972-D3B1-4A7F-9243-6491C2B44393}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36922972-D3B1-4A7F-9243-6491C2B44393}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36922972-D3B1-4A7F-9243-6491C2B44393}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59D840B6-786F-490F-B3B3-27BBAD1F744E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59D840B6-786F-490F-B3B3-27BBAD1F744E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59D840B6-786F-490F-B3B3-27BBAD1F744E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59D840B6-786F-490F-B3B3-27BBAD1F744E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{57380BB2-BDC2-4D76-A272-AEB84A0B4C38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57380BB2-BDC2-4D76-A272-AEB84A0B4C38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57380BB2-BDC2-4D76-A272-AEB84A0B4C38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57380BB2-BDC2-4D76-A272-AEB84A0B4C38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4970CB74-0114-4CC6-B578-92C3189E58D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4970CB74-0114-4CC6-B578-92C3189E58D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4970CB74-0114-4CC6-B578-92C3189E58D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4970CB74-0114-4CC6-B578-92C3189E58D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
